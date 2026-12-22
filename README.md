@@ -1,21 +1,28 @@
-# My Projects:
+## Current Projects
 
-### Python/SQL/Databricks: E2E data pipeline with ETL and analytics
-<a href="https://github.com/slechtd/JobScraper">Repo</a>
+### Playwright / Python: Test Automation Framework
+[GitHub Repository](https://github.com/slechtd/playwright-automation)
 
-My curent passtime. In this project, I wrote a web scraper using Python to gather job-posting data, which is then stored in Azure Data Lake container. This container serves as the landing area for further ETL style processing using Databricks. There, the data is loaded into a bronze-stage Delta table. Silver-stage processing is currently under development.
+A modular, cross-browser web test automation framework built with Python, Playwright and pytest. Designed to demonstrate modern QA automation practices, from maintainable test architecture and reliable browser testing to CI/CD integration, cloud execution and test reporting. The project serves both as a practical automation solution and a hands-on exploration of building production-oriented test infrastructure.
 
-### Java/Selenium: Test automation suite
-<a href="https://github.com/slechtd/seleniumshowcase">Repo</a>
+### Python / SQL / Databricks: E2E Data Pipeline with ETL and Analytics
+[GitHub Repository](https://github.com/slechtd/JobScraper)
 
-A scalable test automation framework using Java, Selenium Webdriver, TestNG, Maven, and related dependencies. Key features include the Page Object Model, parameterized test runs, optimization for parallel executions, advanced GUI interactions, data-driven testing, and a custom logging system with database output.
+My current personal project. I Developed a Python-based web scraper to collect job posting data and store it in an Azure Data Lake container. The data lake serves as the landing area for subsequent ETL processing in Databricks, where data is ingested into Bronze-stage Delta tables. Silver-stage transformations are currently under development.
 
-### iOS: PragueAid app
-<a href="https://github.com/slechtd/pragueaid">Repo</a>
+## Legacy & Miscellaneous
 
-PragueAid is an iOS app using Prague Open Data API to explore nearby pharmacies and medical institutions. It fetches and maps GeoJSON data with MapKit, features dynamic UITableView for details, supports location filtering, and is dark-mode enabled. No third-party dependencies, localized in English and Czech.
+### Selenium / Java: Test Automation Framework
+[GitHub Repository](https://github.com/slechtd/seleniumshowcase)
 
-### Nastdecor: A simple local business website
-<a href="https://github.com/slechtd/nastdecor">Repo</a>
+A scalable test automation framework built with Java, Selenium WebDriver, TestNG, Maven, and related dependencies. Key features include the Page Object Model, parameterized test execution, parallel testing, advanced GUI interactions, data-driven testing, and a custom logging system with database output.
 
-A simple online web presentation / landing page for a local craftsman.
+### iOS: PragueAid App
+[GitHub Repository](https://github.com/slechtd/pragueaid)
+
+An iOS application leveraging Prague's Open Data API to explore nearby pharmacies and medical institutions. Fetches and displays GeoJSON data using MapKit, with dynamic UITableView components, location-based filtering, and dark mode support. Built without third-party dependencies and localized in English and Czech.
+
+### Harbourfield Bank
+[GitHub Repository](https://github.com/slechtd/harbourfield-bank)
+
+A fictional, frontend-only online banking application built primarily as SUT for my Playwright Test Automation Framework.
