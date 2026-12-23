@@ -21,8 +21,3 @@ A scalable test automation framework built with Java, Selenium WebDriver, TestNG
 [GitHub Repository](https://github.com/slechtd/pragueaid)
 
 An iOS application leveraging Prague's Open Data API to explore nearby pharmacies and medical institutions. Fetches and displays GeoJSON data using MapKit, with dynamic UITableView components, location-based filtering, and dark mode support. Built without third-party dependencies and localized in English and Czech.
-
-### Harbourfield Bank
-[GitHub Repository](https://github.com/slechtd/harbourfield-bank)
-
-A fictional, frontend-only online banking application built primarily as SUT for my Playwright Test Automation Framework.
